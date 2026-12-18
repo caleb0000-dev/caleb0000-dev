@@ -10,8 +10,6 @@ Professional background in architectural drafting, BIM coordination, and interio
 
 Selected fit-out projects from more than eight years in construction, with architectural drafting, BIM coordination, and shop drawings that support fabrication and installation.
 
-<details open>
-<summary>Portfolio time-of-day preview</summary>
 
 <a href="https://charlesjohnsilva.com/">
   <picture>
@@ -39,8 +37,6 @@ Web, mobile, and desktop applications shaped by what people need to get done. Re
 - **Salikmata AI** is a Mac workspace for planning, building, and reviewing work, with project context stored locally.
 - **Tuklas** is an iPhone-first app for finding cafés and meeting people who want to explore them.
 
-<details open>
-<summary>Salikmata startup animation</summary>
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="assets/salikmata-startup-loop.svg">
